@@ -3,7 +3,7 @@ Facilitates the publication of news articles, with accompanying photos, to the w
 ##### Standards
 Article photos are resized automatically, according to the following chart.
 
-| Photo Type           | Orientation | Size          |
+| Type                 | Orientation | Size          |
 | :------------------- |:-----------:| -------------:|
 | Single photo         | Portrait    | 250 px tall   |
 | Single photo         | Landscape   | 250 px wide |
