@@ -21,8 +21,8 @@ Feature thumbnails must be cropped according to the following chart, before bein
 
 ##### Maintenance
 * At the start of each month:
-    1. A new folder is created to store the articles and photos.
-    2. The asset factories are updated to point to the new month folder.
-    3. A link to the new month folder is added to the [Archives](http://www.union.edu/news/stories/index.php) page.
+    1. A new folder is created to store that month's articles and photos.
+    2. Asset factories are updated to point to the new folder.
+    3. A link to the new folder is added to the [Archives](http://www.union.edu/news/stories/index.php) page.
 * At the start of each year
     1. 2-year old stories are archived to a new content type.
