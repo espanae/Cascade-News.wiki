@@ -3,7 +3,7 @@ Facilitates the publication of news articles, with accompanying photos, to the w
 ##### Standards
 The following options are available when attaching a photo to an article. These photos are resized automatically.
 
-| Photo Option         | Orientation | Size          |
+| Photo Type           | Orientation | Size          |
 | :------------------- |:-----------:| -------------:|
 | Single photo         | Portrait    | 250 px tall   |
 | Single photo         | Landscape   | 250 px wide |
@@ -12,12 +12,12 @@ The following options are available when attaching a photo to an article. These 
 | Flickr photo gallery | Portrait    | big           |
 | Flickr photo gallery | Landscape   | big           |
 
-Feature story thumbnails must be cropped accordingly before being uploaded to the CMS.
-| Left-Aligned  | Center Aligned  | Right Aligned |
-| :------------ |:---------------:| -----:|
-| col 3 is      | some wordy text | $1600 |
-| col 2 is      | centered        |   $12 |
-| zebra stripes | are neat        |    $1 |
+Feature thumbnails must be cropped accordingly before being uploaded to the CMS.
+
+| Location                  | Photo Dimensions |
+| :------------------------ |:----------------:|
+| http://www.union.edu      | 177 x 108        |
+| http://www.union.edu/news | 688 x 250        |
 
 ##### Maintenance
 * At the start of each month:
