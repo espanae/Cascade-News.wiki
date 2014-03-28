@@ -1,7 +1,7 @@
 Facilitates the publication of news articles, with accompanying photos, to the web. Articles are categorized as Releases, Announcements or Union in the Media.
 
 ##### Standards
-The following options are available when attaching a photo to an article. These photos are resized automatically.
+Article photos are resized automatically, according to the following chart.
 
 | Photo Type           | Orientation | Size          |
 | :------------------- |:-----------:| -------------:|
@@ -12,7 +12,7 @@ The following options are available when attaching a photo to an article. These 
 | Flickr photo gallery | Portrait    | big           |
 | Flickr photo gallery | Landscape   | big           |
 
-Feature thumbnails must be cropped accordingly before being uploaded to the CMS.
+Feature thumbnails must be cropped according to the following chart, before being uploaded to the CMS.
 
 | Location                  | Photo Dimensions |
 | :------------------------ |:----------------:|
