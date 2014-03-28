@@ -12,7 +12,7 @@ Article photos are resized automatically, according to the following chart.
 | Flickr photo gallery | Portrait    | big           |
 | Flickr photo gallery | Landscape   | big           |
 
-Feature thumbnails must be cropped according to the following chart, before being uploaded to the CMS.
+Feature thumbnails must be cropped before being uploaded to the CMS.
 
 | Location                  | Photo Dimensions |
 | :------------------------ |:----------------:|
