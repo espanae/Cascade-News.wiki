@@ -6,7 +6,7 @@ The following options are available when attaching a photo to an article. These 
 | Photo Option         | Orientation | Size          |
 | :------------------- |:-----------:| -------------:|
 | Single photo         | Portrait    | 250 px tall   |
-| Single photo         | Landscape   | 250 px x wide |
+| Single photo         | Landscape   | 250 px wide |
 | Photo gallery        | Portrait    | 700 px tall   |
 | Photo gallery        | Landscape   | 700 px wide   |
 | Flickr photo gallery | Portrait    | big           |
