@@ -2,6 +2,7 @@ Facilitates the publication of news articles, with accompanying photos, to the w
 
 ##### Standards
 The following options are available when attaching a photo to an article. These photos are resized automatically.
+
 | Photo Option         | Orientation | Size          |
 | :------------------- |:-----------:| -------------:|
 | Single photo         | Portrait    | 250 px tall   |
