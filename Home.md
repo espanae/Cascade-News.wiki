@@ -2,14 +2,14 @@ Facilitates the publication of news articles, with accompanying photos, to the w
 
 ##### Standards
 The following options are available when attaching a photo to an article. These photos are resized automatically.
-| Photo Option  | Orientation  | Size |
-| :------------ |:---------------:| -----:|
-| Single photo | Portrait | 250 px tall |
-| Single photo | Landscape | 250 px x wide |
-| Photo gallery | Portrait | 700 px tall |
-| Photo gallery | Landscape  | 700 px wide |
-| Flickr photo gallery | Portrait  | big |
-| Flickr photo gallery | Landscape  | big |
+| Photo Option         | Orientation | Size          |
+| :------------------- |:-----------:| -------------:|
+| Single photo         | Portrait    | 250 px tall   |
+| Single photo         | Landscape   | 250 px x wide |
+| Photo gallery        | Portrait    | 700 px tall   |
+| Photo gallery        | Landscape   | 700 px wide   |
+| Flickr photo gallery | Portrait    | big           |
+| Flickr photo gallery | Landscape   | big           |
 
 Feature story thumbnails must be cropped accordingly before being uploaded to the CMS.
 | Left-Aligned  | Center Aligned  | Right Aligned |
