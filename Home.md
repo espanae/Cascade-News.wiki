@@ -20,9 +20,17 @@ Feature thumbnails must be cropped before being uploaded to the CMS.
 | http://www.union.edu/news | 688 x 250        |
 
 ##### Maintenance
-* At the start of each month:
-    1. A new folder is created to store that month's articles and photos.
-    2. Asset factories are updated to point to the new folder.
-    3. A link to the new folder is added to the [Archives](http://www.union.edu/news/stories/index.php) page.
-* At the start of each year
-    1. 2-year old stories are archived to a new content type.
+
+| When | Task |
+| :--- | :--- |
+| Monthly | Create a new folder. (e.g. "01" for January) |
+| Monthly | Point the following Asset Factories to the new folder: |
+| | News and Events > Story |
+| | News and Events > Union in the Media |
+| | News and Events > Upload Photo > A single photo > Landscape |
+| | News and Events > Upload Photo > A single photo > Portrait |
+| | News and Events > Upload Photo > Photo gallery > Landscape |
+| | News and Events > Upload Photo > Photo gallery > Portrait |
+| | News and Events > Upload Photo > No resize |
+| | Add the new month to the [Archives](http://www.union.edu/news/stories/index.php) page |
+| Yearly | Archive two year old stories to an archival content type. |
