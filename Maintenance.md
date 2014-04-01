@@ -12,5 +12,5 @@
 | | _New > News and Events > Upload Photo > Photo gallery > Portrait_ |
 | | _New > News and Events > Upload Photo > No resize_ |
 | Monthly | Add the new month to the [Archives](http://www.union.edu/news/stories/index.php) page. |
-| Monthly | Edit the publish set (_/News/Daily at 530 pm_) to publish the new month folder's index. |
+| Monthly | Edit the publish set (_/News/Hourly on weekdays_) to publish the new month folder's index. |
 | Yearly | Archive two year old stories to an archival content type. |
