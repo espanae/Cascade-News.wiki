@@ -3,14 +3,11 @@ Facilitates the publication of news articles, with accompanying photos, to the w
 ##### Standards
 Article photos are resized automatically, according to the following chart.
 
-| Type                 | Orientation | Size          |
-| :------------------- |:-----------:| -------------:|
-| Single photo         | Portrait    | 250 px tall   |
-| Single photo         | Landscape   | 250 px wide |
-| Photo gallery        | Portrait    | 700 px tall   |
-| Photo gallery        | Landscape   | 700 px wide   |
-| Flickr photo gallery | Portrait    | big           |
-| Flickr photo gallery | Landscape   | big           |
+| Type                 | Size    |
+| :------------------- | :-------|
+| Single photo         | 250 px  |
+| Photo gallery        | 700 px  |
+| Flickr photo gallery | 1024 px |
 
 Feature thumbnails must be cropped before being uploaded to the CMS.
 
