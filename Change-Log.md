@@ -27,7 +27,6 @@ February 20, 2014
 
 * Created Story 2011 content type (copy of 'Story') to reduce size of main Story index.
 * Created Story 2011 index block.
-
 * Added region 'RECENTHEADLINES-2011' to announcements template.
 * Bulk changed January 2011 stories to Story 2011 content type (23)
 * Bulk changed February 2011 stories to Story 2011 content type (24)
