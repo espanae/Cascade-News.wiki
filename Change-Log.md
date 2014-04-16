@@ -1,5 +1,8 @@
+* Working on President Ainlay news feed
+* Migrated all 2011 articles to '2011 Archives' content type.
+
 April 16, 2014
-* Created President Ainlay news feed
+* Changed Announcements to display the same number of stories as Student News.
 
 March 5, 2014
 * Switched site://reboot/news/index to 'News Hub 4' Content Type.
