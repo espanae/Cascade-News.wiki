@@ -1,8 +1,8 @@
 **xPaths.xsl**
-
-`<xsl:variable name="maxStories" select="15"/>
-<xsl:variable name="announcements" select="//system-page[dynamic-metadata[name='category']/value = 'Announcements'][start-date]"/>`
-
+```
+<xsl:variable name="maxStories" select="15"/>
+<xsl:variable name="announcements" select="//system-page[dynamic-metadata[name='category']/value = 'Announcements'][start-date]"/>
+```
 **Archive - Announcements – teasers.xsl**
 
 ```
@@ -17,7 +17,8 @@
 
 **storyListing.xsl**
 
-```<xsl:template match="system-page">
+```
+<xsl:template match="system-page">
   <xsl:param name="n"/> 
    <li>
      <xsl:if test="position() &lt;= $n">
@@ -29,4 +30,5 @@
        <xsl:value-of select="teaser"/>
      </xsl:if>
    </li>
-</xsl:template>```
+</xsl:template>
+```
