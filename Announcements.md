@@ -15,16 +15,16 @@
 
 **storyListing.xsl**
 
-`<xsl:template match="system-page">`
-  `<xsl:param name="n"/> `
-  `<li>`
-    `<xsl:if test="position() &lt;= $n">    `
-      `<xsl:value-of select="date-converter:convertMonthDate(number(start-date))"/><br/>`
-      `<a class="post-title" href="{link}" title="{title} {date-converter:convertMonthDate(number(start-date))}">`
-        `<xsl:value-of select="title"/>`
-      `</a>`
-      `<br/>`
-      `<xsl:value-of select="teaser"/>`
-    `</xsl:if>`
-  `</li>`
-`</xsl:template>`
+```<xsl:template match="system-page">
+  <xsl:param name="n"/> 
+   <li>
+     <xsl:if test="position() &lt;= $n">
+       <xsl:value-of select="date-converter:convertMonthDate(number(start-date))"/><br/>
+       <a class="post-title" href="{link}" title="{title} {date-converter:convertMonthDate(number(start-date))}">
+         <xsl:value-of select="title"/>
+       </a>
+       <br/>
+       <xsl:value-of select="teaser"/>
+     </xsl:if>
+   </li>
+</xsl:template>```
