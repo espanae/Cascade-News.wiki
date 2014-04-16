@@ -1,8 +1,10 @@
 **xPaths.xsl**
+
 `<xsl:variable name="maxStories" select="15"/>
 <xsl:variable name="announcements" select="//system-page[dynamic-metadata[name='category']/value = 'Announcements'][start-date]"/>`
 
 **Archive - Announcements – teasers.xsl**
+
 `<ul class="post-list post-list-alt">`
     `<!-- Loop through every <system-page> element categorized under "Around Campus" -->`
     `<xsl:apply-templates select="$announcements">`
@@ -12,6 +14,7 @@
 `</ul>`
 
 **storyListing.xsl**
+
 `<xsl:template match="system-page">`
   `<xsl:param name="n"/> `
   `<li>`
