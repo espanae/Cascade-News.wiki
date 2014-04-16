@@ -5,13 +5,13 @@
 
 **Archive - Announcements – teasers.xsl**
 
-`<ul class="post-list post-list-alt">`
-    `<!-- Loop through every <system-page> element categorized under "Around Campus" -->`
-    `<xsl:apply-templates select="$announcements">`
-      `<xsl:with-param name="n" select="$maxStories"/>`
-      `<xsl:sort data-type="number" order="descending" select="start-date"/>`
-  `</xsl:apply-templates>`
-`</ul>`
+`<ul class="post-list post-list-alt">
+    <!-- Loop through every <system-page> element categorized under "Around Campus" -->
+    <xsl:apply-templates select="$announcements">
+      <xsl:with-param name="n" select="$maxStories"/>
+      <xsl:sort data-type="number" order="descending" select="start-date"/>
+  </xsl:apply-templates>
+</ul>`
 
 **storyListing.xsl**
 
