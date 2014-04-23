@@ -1,5 +1,10 @@
 * Working on President Ainlay news feed
-* Migrated all 2011 articles to '2011 Archives' content type.
+
+April 23, 2014
+* Show 15 most recent articles on Campus News and Union in the Media.
+
+April 22, 2014
+* Split 'Stories' content type into yearly content types (e.g. '2011 Archives', '2012 Archives').
 
 April 16, 2014
 * Changed Announcements to display the same number of stories as Student News.
