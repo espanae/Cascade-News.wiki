@@ -4,9 +4,9 @@
 | | News and Events > Month folder |
 | | **And edit the folder index page's Display Name and Title fields.** |
 | Monthly | **Point the following Asset Factories to the new folder:** |
-| |  News and Events > Story_ |
-| |  News and Events > Union in the Media_ |
-| |  News and Events > Upload Photo > A single photo > Landscape_ |
+| |  News and Events > Story |
+| |  News and Events > Union in the Media |
+| |  News and Events > Upload Photo > A single photo > Landscape |
 | |  News and Events > Upload Photo > A single photo > Portrait |
 | |  News and Events > Upload Photo > Photo gallery > Landscape |
 | |  News and Events > Upload Photo > Photo gallery > Portrait |
