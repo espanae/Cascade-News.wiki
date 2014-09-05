@@ -3,7 +3,7 @@
 | Monthly | **Create a new folder (e.g. "01" for January) using:** |
 | | News and Events > Month folder |
 | | **And edit the folder index page's Display Name and Title fields.** |
-| Monthly | **Point the following Asset Factories to the new folder:** |
+| Monthly | **Change the following Asset Factory Placement Folders to the new month:** |
 | |  News and Events > Story |
 | |  News and Events > Union in the Media |
 | |  News and Events > Upload Photo > A single photo > Landscape |
