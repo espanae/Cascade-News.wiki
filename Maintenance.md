@@ -13,4 +13,5 @@
 | |  News and Events > Upload Photo > No resize |
 | Monthly | **Add the new month to the [Archives](http://www.union.edu/news/stories/index.php) page.** |
 | Monthly | **Edit the publish set** (/News/Weekdays at 1730) **to publish the new month folder's index.** |
+| Yearly | **Create folder type index block for new year folder** |
 | Yearly | **Archive two year old stories to an archival content type.** |
